@@ -819,3 +819,46 @@
 @font-face { font-family: 'Kitsch Text'; src: url('../font-files/Kitsch/Kitsch-Text-Extrabold-Italic-trial.ttf') format('truetype'); font-weight: 800; font-style: italic; font-display: swap; }
 @font-face { font-family: 'Kitsch Text'; src: url('../font-files/Kitsch/Kitsch-Text-Black-trial.ttf') format('truetype'); font-weight: 900; font-style: normal; font-display: swap; }
 @font-face { font-family: 'Kitsch Text'; src: url('../font-files/Kitsch/Kitsch-Text-Black-Italic-trial.ttf') format('truetype'); font-weight: 900; font-style: italic; font-display: swap; }
+/* === EXPOSURE 205TF === */
+@font-face { font-family: 'Exposure 205TF'; src: url('../font-files/Exposure-205TF/Exposure-[0]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF'; src: url('../font-files/Exposure-205TF/Exposure-[0]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -100'; src: url('../font-files/Exposure-205TF/Exposure-[-100]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -100'; src: url('../font-files/Exposure-205TF/Exposure-[-100]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -90'; src: url('../font-files/Exposure-205TF/Exposure-[-90]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -90'; src: url('../font-files/Exposure-205TF/Exposure-[-90]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -80'; src: url('../font-files/Exposure-205TF/Exposure-[-80]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -80'; src: url('../font-files/Exposure-205TF/Exposure-[-80]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -70'; src: url('../font-files/Exposure-205TF/Exposure-[-70]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -70'; src: url('../font-files/Exposure-205TF/Exposure-[-70]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -60'; src: url('../font-files/Exposure-205TF/Exposure-[-60]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -60'; src: url('../font-files/Exposure-205TF/Exposure-[-60]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -50'; src: url('../font-files/Exposure-205TF/Exposure-[-50]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -50'; src: url('../font-files/Exposure-205TF/Exposure-[-50]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -40'; src: url('../font-files/Exposure-205TF/Exposure-[-40]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -40'; src: url('../font-files/Exposure-205TF/Exposure-[-40]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -30'; src: url('../font-files/Exposure-205TF/Exposure-[-30]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -30'; src: url('../font-files/Exposure-205TF/Exposure-[-30]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -20'; src: url('../font-files/Exposure-205TF/Exposure-[-20]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -20'; src: url('../font-files/Exposure-205TF/Exposure-[-20]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -10'; src: url('../font-files/Exposure-205TF/Exposure-[-10]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF -10'; src: url('../font-files/Exposure-205TF/Exposure-[-10]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +10'; src: url('../font-files/Exposure-205TF/Exposure-[+10]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +10'; src: url('../font-files/Exposure-205TF/Exposure-[+10]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +20'; src: url('../font-files/Exposure-205TF/Exposure-[+20]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +20'; src: url('../font-files/Exposure-205TF/Exposure-[+20]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +30'; src: url('../font-files/Exposure-205TF/Exposure-[+30]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +30'; src: url('../font-files/Exposure-205TF/Exposure-[+30]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +40'; src: url('../font-files/Exposure-205TF/Exposure-[+40]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +40'; src: url('../font-files/Exposure-205TF/Exposure-[+40]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +50'; src: url('../font-files/Exposure-205TF/Exposure-[+50]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +50'; src: url('../font-files/Exposure-205TF/Exposure-[+50]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +60'; src: url('../font-files/Exposure-205TF/Exposure-[+60]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +60'; src: url('../font-files/Exposure-205TF/Exposure-[+60]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +70'; src: url('../font-files/Exposure-205TF/Exposure-[+70]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +70'; src: url('../font-files/Exposure-205TF/Exposure-[+70]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +80'; src: url('../font-files/Exposure-205TF/Exposure-[+80]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +80'; src: url('../font-files/Exposure-205TF/Exposure-[+80]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +90'; src: url('../font-files/Exposure-205TF/Exposure-[+90]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +90'; src: url('../font-files/Exposure-205TF/Exposure-[+90]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +100'; src: url('../font-files/Exposure-205TF/Exposure-[+100]Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Exposure 205TF +100'; src: url('../font-files/Exposure-205TF/Exposure-[+100]Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
