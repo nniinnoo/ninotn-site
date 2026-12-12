@@ -540,10 +540,10 @@ body.dark .blog__list:hover {
 }
 
 .blog__list-title-details>p {
-  font-family: 'Exposure 205TF', serif;
+  font-family: 'TT Norms Pro', sans-serif;
   font-size: 1.15rem;
   font-weight: 400;
-  letter-spacing: 0;
+  letter-spacing: 0.02em;
   color: var(--subtle-dark-3);
   opacity: 0.8;
   margin-top: -0.15rem;
@@ -939,6 +939,7 @@ label.margin-toggle:not(.sidenote-number) {
     display: none;
   }
 
+  .sidenote:target,
   .margin-toggle:checked+.sidenote,
   .margin-toggle:checked+.margin-note {
     display: block;
@@ -2184,7 +2185,7 @@ body.dark .scroll-ruler__section-tick {
 
   .blog__list-title-details > p {
     font-size: 1rem;
-    letter-spacing: -0.01em;
+    letter-spacing: 0.01em;
   }
 
   .blog__list-title-details > div {

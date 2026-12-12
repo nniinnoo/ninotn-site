@@ -1,3 +1,4 @@
+import "../assets/styles/recovery.css";
 import React from "react";
 import { graphql, navigate } from "gatsby";
 import PropTypes from "prop-types";
@@ -60,7 +61,7 @@ export default function PostTemplate({ data = [], location }) {
       <ScrollRuler sections={sections} />
       <div className="blog__post-container">
         <div className="blog__post-content-center">
-          <article>
+          <article data-slug={post.frontmatter.slug}>
             <h1 className="blog__post-title">{post.frontmatter.title}</h1>
             <div className="blog__post-title-details">
               <span>

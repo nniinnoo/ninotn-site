@@ -191,26 +191,27 @@ function About() {
                     marginRight: "24px",
                     borderRadius: "3px",
                     marginTop: "12px",
+                    marginBottom: "-30px",
                   }}
                 />
                 <p style={{ textAlign: "justify" }}>
-                  I grew up in a sleepy little town in North Sumatra, it's
+                  I grew up in a sleepy little town in North Sumatra, somewhere
                   between mountains and sea-facing the Indian Ocean. The hobbies
                   that you're likely to develop in a place like that are hiking,
                   swimming, fishing and wondering what lies beyond the sea and
-                  the mountain. After high school, I took my first sail to study
-                  cs and maths. Later, I began my professional career as a
-                  software engineer in Jakarta,
+                  the mountain. After high school, I set sail to study cs &
+                  maths. Later, I began my professional career as a software
+                  engineer in Jakarta. After the pandemic, I took another big
+                  voyage and somehow ended up in Southern France. I pursue a
+                  master's degree at the Université de Toulouse. Now I'm mostly
+                  drowning in the study of theorems and formal proofs.
                 </p>
               </div>
               <p style={{ textAlign: "justify" }}>
-                After the pandemic, I took another big voyage and somehow ended
-                up in Southern France. I pursue a master's degree at the
-                Université de Toulouse. Now I'm mostly drowning in the study of
-                theorems and formal proofs. I have many interests that I still
-                regularly do to this day: I enjoy cycling, climbing, reading,
-                playing guitar/piano, drawing, capturing moments, meditating,
-                and searching for nature in spare time.
+                I have many interests that I still regularly do to this day: I
+                enjoy cycling, climbing, reading, playing guitar/piano, drawing,
+                capturing moments, meditating, and searching for nature in spare
+                time.
               </p>
             </div>
             <div id="section-travel">

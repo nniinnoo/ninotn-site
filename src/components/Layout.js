@@ -9,42 +9,20 @@ import "@assets/styles/global.css";
 
 function Layout({ children }) {
   const [theme, setTheme] = useState("light");
-  const windowGlobal = typeof window !== "undefined" && window;
-
-  const defaultTheme = "light";
-  let currentTheme = "";
 
   useEffect(() => {
-    if (windowGlobal.localStorage.getItem("theme") === null) {
-      windowGlobal.localStorage.setItem("theme", defaultTheme);
-      document.body.classList.add(defaultTheme);
-      setTheme(defaultTheme);
-    } else {
-      currentTheme = windowGlobal.localStorage.getItem("theme");
-      document.body.classList.add(currentTheme);
-      setTheme(currentTheme);
-    }
-  });
-
-  const setDarkTheme = () => {
-    document.body.classList.remove(currentTheme);
-    document.body.classList.add("dark");
-    setTheme("dark");
-    windowGlobal.localStorage.setItem("theme", "dark");
-  };
-
-  const setLightTheme = () => {
-    document.body.classList.remove(currentTheme);
-    document.body.classList.add("light");
-    setTheme("light");
-    windowGlobal.localStorage.setItem("theme", "light");
-  };
+    setTheme(document.body.classList.contains("dark") ? "dark" : "light");
+  }, []);
 
   const onUpdateTheme = () => {
-    if (currentTheme === "light") {
-      setDarkTheme();
-    } else {
-      setLightTheme();
+    const nextTheme = theme === "light" ? "dark" : "light";
+    document.body.classList.remove("light", "dark");
+    document.body.classList.add(nextTheme);
+    setTheme(nextTheme);
+    try {
+      window.localStorage.setItem("theme", nextTheme);
+    } catch (error) {
+      // The toggle still works when browser storage is disabled.
     }
   };
 
